@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Трубка на скруглённом квадрате; fillType на API 23 нет — только простые фигуры. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FF1E8E3E"
+        android:pathData="M14,2h20a12,12 0 0 1 12,12v20a12,12 0 0 1 -12,12h-20a12,12 0 0 1 -12,-12v-20a12,12 0 0 1 12,-12z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M17,11h4.5l2.2,6 -3,2.2c1.6,3.2 4,5.6 7.2,7.2l2.2,-3 6,2.2v4.5c0,1.4 -1.1,2.4 -2.5,2.4C22.7,32.5 15.5,25.3 14.6,13.5c0,-1.4 1,-2.5 2.4,-2.5z" />
+</vector>
